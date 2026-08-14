@@ -1,16 +1,68 @@
-## Hi there 👋
 
-<!--
-**hermansyah-analyst/hermansyah-analyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Herman Syah 👋
 
-Here are some ideas to get you started:
+### Data Analyst | SQL • Excel • Power BI • Looker Studio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m a Data Analyst with experience in sales reporting, operational analytics, and business performance analysis.
+
+I specialize in transforming raw and unstructured data into clear reports, interactive dashboards, and actionable insights that support data-driven decision-making.
+
+## 🛠️ Skills & Tools
+
+* **SQL:** MySQL
+* **Spreadsheet:** Microsoft Excel, Google Sheets
+* **Data Visualization:** Power BI, Looker Studio
+* **Analytics:** Data Cleaning, Data Analysis, Sales Reporting, Dashboard Development
+* **Business Analysis:** KPI Tracking, Performance Analysis, Root Cause Analysis
+
+## 📊 Featured Projects
+
+### 1. Sales Performance Analysis
+
+An end-to-end sales analytics project focused on transforming operational data into meaningful business insights.
+
+**Key activities:**
+
+* Standardized and cleaned raw data using Excel
+* Performed data cleaning and analysis using MySQL
+* Analyzed sales performance and key business metrics
+* Built an interactive Power BI dashboard for performance monitoring
+
+**Tools:** MySQL • Excel • Power BI
+
+👉 [View Project](https://github.com/hermansyah-analyst/data-analytics-portfolio)
+
+### 2. Digital Financial Product Analysis
+
+A business analytics project focused on customer behavior, product performance, funnel analysis, and root cause identification.
+
+**Key activities:**
+
+* Analyzed customer and product performance data
+* Conducted funnel and segmentation analysis
+* Performed root cause analysis using the 5 Whys framework
+* Developed data-driven recommendations for business improvement
+
+**Tools:** MySQL • Power BI • Business Analysis
+
+👉 [View Project](https://github.com/hermansyah-analyst/data-analytics-portfolio)
+
+## 💼 What I Can Help With
+
+* Sales & operational reporting
+* Data cleaning and transformation
+* SQL data analysis
+* Excel & Google Sheets reporting
+* Power BI dashboard development
+* KPI and performance analysis
+* Business insights and data-driven recommendations
+
+## 🤝 Let's Connect
+
+I’m open to Data Analyst opportunities, freelance projects, and collaborations in data analytics.
+
+👉 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/abangherman2345/)
+
+---
+
+*"Turning data into meaningful business insights."*
