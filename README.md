@@ -12,6 +12,7 @@ I specialize in transforming raw and unstructured data into clear reports, inter
 * **SQL:** MySQL
 * **Spreadsheet:** Microsoft Excel, Google Sheets
 * **Data Visualization:** Power BI, Looker Studio
+* **Automation:** Python for automation
 * **Analytics:** Data Cleaning, Data Analysis, Sales Reporting, Dashboard Development
 * **Business Analysis:** KPI Tracking, Performance Analysis, Root Cause Analysis
 
