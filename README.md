@@ -26,10 +26,11 @@ An end-to-end sales analytics project focused on transforming operational data i
 
 * Standardized and cleaned raw data using Excel
 * Performed data cleaning and analysis using MySQL
+* Automation copied data from SQL to Google Sheet using Python
 * Analyzed sales performance and key business metrics
 * Built an interactive Power BI dashboard for performance monitoring
 
-**Tools:** MySQL • Excel • Power BI
+**Tools:** Excel • MySQL • Python • Google Sheet • Power BI
 
 👉 [View Project](https://github.com/hermansyah-analyst/data-analytics-portfolio)
 
@@ -44,7 +45,7 @@ A business analytics project focused on customer behavior, product performance, 
 * Performed root cause analysis using the 5 Whys framework
 * Developed data-driven recommendations for business improvement
 
-**Tools:** MySQL • Power BI • Business Analysis
+**Tools:** Excel • MySQL • Python • Google Sheet • Power BI
 
 👉 [View Project](https://github.com/hermansyah-analyst/data-analytics-portfolio)
 
@@ -53,6 +54,7 @@ A business analytics project focused on customer behavior, product performance, 
 * Sales & operational reporting
 * Data cleaning and transformation
 * SQL data analysis
+* Python Automation
 * Excel & Google Sheets reporting
 * Power BI dashboard development
 * KPI and performance analysis
