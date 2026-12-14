@@ -1,7 +1,7 @@
 
-# Hi, I'm Herman Syah 👋
+# Hi, I'm Hermansyah 👋
 
-### Data Analyst | SQL • Excel • Power BI • Looker Studio
+### Data Analyst | Excel • MySQL • Power BI • Looker Studio • Phyton
 
 I’m a Data Analyst with experience in sales reporting, operational analytics, and business performance analysis.
 
