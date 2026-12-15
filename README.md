@@ -24,7 +24,7 @@ An end-to-end sales analytics project focused on transforming operational data i
 
 **Key activities:**
 
-* Standardized and cleaned raw data using Excel
+* Built a MySQL pipeline: raw CSV → staging → cleaning views → anonymized reporting view
 * Performed data cleaning and analysis using MySQL
 * Automation copied data from SQL to Google Sheet using Python
 * Analyzed sales performance and key business metrics
