@@ -47,7 +47,7 @@ A business analytics project focused on customer behavior, product performance, 
 
 **Tools:** Excel • MySQL • Python • Google Sheet • Power BI
 
-👉 [View Project](https://github.com/hermansyah-analyst/data-analytics-portfolio)
+👉 [View Project](https://github.com/hermansyah-analyst/Digital-Financial-Product-Analysis)
 
 ## 💼 What I Can Help With
 
