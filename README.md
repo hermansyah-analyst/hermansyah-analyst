@@ -32,7 +32,7 @@ An end-to-end sales analytics project focused on transforming operational data i
 
 **Tools:** Excel • MySQL • Python • Google Sheet • Power BI
 
-👉 [View Project](https://github.com/hermansyah-analyst/data-analytics-portfolio)
+👉 [View Project](https://github.com/hermansyah-analyst/sales_performance_analysis)
 
 ### 2. Digital Financial Product Analysis
 
